@@ -32,7 +32,10 @@ class ApplicationContainer:
         self.expense_repository = SQLiteExpenseRepository(self.connection)
         self.budget_repository = SQLiteBudgetRepository(self.connection)
 
-        self.create_expense = CreateExpense(self.expense_repository)
+        self.create_expense = CreateExpense(
+            self.expense_repository,
+            self.budget_repository,
+        )
         self.list_expenses = ListExpenses(self.expense_repository)
 
         self.create_budget = CreateBudget(self.budget_repository)

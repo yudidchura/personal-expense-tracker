@@ -5,6 +5,7 @@ def create_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="expense-tracker",
         description="Personal Expense Tracker - Manage your expenses and budgets.",
+        epilog="Developed by: Yudid Zenaida Chura Caiguara",
     )
 
     subparsers = parser.add_subparsers(
@@ -12,7 +13,6 @@ def create_parser() -> argparse.ArgumentParser:
         required=True,
     )
 
-    # Register an expense
     add_expense = subparsers.add_parser(
         "add-expense",
         help="Register a new expense.",

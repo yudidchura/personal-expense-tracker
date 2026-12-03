@@ -11,3 +11,4 @@ class ExpenseResponse:
     category: str
     description: str
     expense_date: date
+    status: str = "SIN PRESUPUESTO"

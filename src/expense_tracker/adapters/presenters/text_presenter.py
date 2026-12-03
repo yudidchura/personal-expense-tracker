@@ -31,8 +31,9 @@ class TextPresenter:
                     f"ID: {expense.id}",
                     f"Monto: Bs {expense.amount:.2f}",
                     f"Categoría: {expense.category}",
-                    f"Descripción: {expense.description}",
-                    f"Fecha: {expense.expense_date.isoformat()}",
+                    f"Descripción: {expense.description}\n"
+                    f"Fecha: {expense.expense_date.isoformat()}\n"
+                    f"Estado del presupuesto: {expense.status}",
                 ]
             )
 

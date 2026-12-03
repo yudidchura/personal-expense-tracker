@@ -28,6 +28,7 @@ class JsonPresenter:
                 "category": expense.category,
                 "description": expense.description,
                 "expense_date": expense.expense_date,
+                "status": expense.status,
             },
             default=cls._serialize,
             ensure_ascii=False,
